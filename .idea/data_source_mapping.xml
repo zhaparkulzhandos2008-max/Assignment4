@@ -2,5 +2,6 @@
 <project version="4">
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/.idea/queries/Query.sql" value="64be7f43-447c-41df-849f-be074ee54838" />
+    <file url="file://$PROJECT_DIR$/.idea/queries/Query_1.sql" value="c369bdfe-6b10-455c-84a1-56f23a7a0081" />
   </component>
 </project>
